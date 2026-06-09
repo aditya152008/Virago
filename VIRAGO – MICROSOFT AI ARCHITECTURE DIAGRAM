@@ -1,0 +1,63 @@
+VIRAGO – MICROSOFT AI ARCHITECTURE DIAGRAM
+
+                     ┌───────────────────────────┐
+                     │      Women Passengers     │
+                     │       & Drivers           │
+                     └─────────────┬─────────────┘
+                                   │
+                                   ▼
+                ┌──────────────────────────────────┐
+                │      VIRAGO MOBILE APP           │
+                │ Ride Booking • SOS • Tracking    │
+                │ Ratings • Payments • Support     │
+                └─────────────┬────────────────────┘
+                              │
+    ┌─────────────────────────┼─────────────────────────┐
+    │                         │                         │
+    ▼                         ▼                         ▼
+
+┌─────────────────┐   ┌─────────────────────┐   ┌─────────────────────┐
+│ Microsoft       │   │ Microsoft 365       │   │ GitHub Copilot      │
+│ Foundry         │   │ Copilot             │   │                     │
+├─────────────────┤   ├─────────────────────┤   ├─────────────────────┤
+│ AI Safety Agent │   │ Incident Reports    │   │ App Development     │
+│ Risk Detection  │   │ Driver Training     │   │ Code Generation     │
+│ Emergency AI    │   │ Safety Documents    │   │ Testing & Debugging │
+│ Route Analysis  │   │ Data Analytics      │   │ Deployment Support  │
+│ Smart Matching  │   │ Presentations       │   │ Backend APIs        │
+└─────────┬───────┘   └─────────┬───────────┘   └─────────┬───────────┘
+│                     │                         │
+└──────────────┬──────┴──────────────┬──────────┘
+│                     │
+▼                     ▼
+
+          ┌───────────────────────────────────────┐
+          │        VIRAGO OPERATIONS CENTER       │
+          ├───────────────────────────────────────┤
+          │ 24/7 Monitoring Dashboard            │
+          │ High-Alert Night Safety Mode         │
+          │ Driver Verification System           │
+          │ Complaint & Feedback Management      │
+          │ CCTV & Camera Incident Review        │
+          └───────────────┬───────────────────────┘
+                          │
+                          ▼
+
+          ┌───────────────────────────────────────┐
+          │ Emergency Response Network            │
+          ├───────────────────────────────────────┤
+          │ SOS Alerts                            │
+          │ Emergency Contact Sharing             │
+          │ Integration with 112 Services         │
+          │ Security Team Dispatch                │
+          └───────────────────────────────────────┘
+
+DATA FLOW
+
+1. Passenger books a ride through the Virago App.
+2. Microsoft Foundry AI verifies safety conditions and matches the passenger with a verified woman driver.
+3. Real-time monitoring tracks ride status and detects unusual risks.
+4. SOS events automatically trigger emergency workflows and alerts.
+5. Microsoft 365 Copilot generates safety reports, analytics, presentations, and operational documents.
+6. GitHub Copilot accelerates software development, testing, and deployment of the Virago platform.
+7. Operations Center monitors all rides, especially during High-Alert Night Safety Mode (11 PM – 6 AM).
